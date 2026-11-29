@@ -58,7 +58,7 @@ def prueba_estrategia (precios,corta,larga):
     
     sharpe_buy = mr.sharpe(retornos_buy)
     
-    return sharpe_estra_medias,sharpe_buy
+    return sharpe_estra_medias,sharpe_buy,retornos_estrategia_medias,retornos_buy
     
     
     
