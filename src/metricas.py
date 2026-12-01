@@ -20,6 +20,9 @@ def sharpe (retornos):
     r = retorno_anualizado(retornos)
     v = volatilidad_anualizada(retornos)
     
+    if np.isclose(v, 0):
+        return 0.0
+    
     s = r / v
     
     return s
